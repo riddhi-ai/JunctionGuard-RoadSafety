@@ -1,10 +1,10 @@
 <p align="center"><img src="web/icon.png" width="90" alt="Junction Guard icon"></p>
 
-# Junction Guard 4.1
+# Junction Guard
 **Predict Early. Warn Both.**
 
 RURAL CONNECT 4.0 | Road Safety Hackathon 2027  
-PS 01 — Safer Speeds on Rural Roads and Highways
+PS 01 : Safer Speeds on Rural Roads and Highways
 
 ## 1. The Problem
 1. The Problem
