@@ -239,7 +239,7 @@ Actual accident reduction has not yet been established.
 
 ---
 
-**Junction Guard — Predict Early. Warn Both.**
+**Junction Guard - Predict Early. Warn Both.**
 
 *Research prototype for controlled demonstrations only.
 Not a certified collision-prevention system.
