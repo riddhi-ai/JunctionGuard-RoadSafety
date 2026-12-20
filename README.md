@@ -1,61 +1,145 @@
 <p align="center"><img src="web/icon.png" width="90" alt="Junction Guard icon"></p>
 
-# Junction Guard
-**Predict Early. Warn Both.**
+<p align="center">
+  <img src="web/icon.png" width="100" alt="Junction Guard Logo">
+</p>
 
-RURAL CONNECT 4.0 | Road Safety Hackathon 2027  
-PS 01 : Safer Speeds on Rural Roads and Highways
+# Junction Guard 4.1
+### Predict Early. Warn Both.
 
-## 1. The Problem
-1. The Problem
-At unsignalized rural highway junctions, vehicles approaching from different directions may enter the intersection simultaneously, creating a risk of collision. High speeds, limited visibility, varying vehicle speeds and unpredictable crossing behaviour increase this risk.
+**RURAL CONNECT 4.0 | Road Safety Hackathon 2027**
 
-Conventional static warning signs cannot detect approaching vehicles, predict potential conflicts or provide timely warnings to individual road users.
+**PS 01 — Safer Speeds on Rural Roads and Highways**
 
-Junction Guard aims to address this gap through predictive collision-risk assessment, roadside sensors, GPS-based vehicle tracking and early warning notifications.
+## 1. Live Demo
 
-When a tractor enters a highway from a village road, a fast-moving car may reach the same junction at the same time. Ordinary warning signs cannot detect this danger.
+| Access | Details |
+|---|---|
+| Dashboard | [Open Dashboard](https://junctionguard41-production.up.railway.app/) |
+| Vehicle Interface | [Open Mobile Interface](https://junctionguard41-production.up.railway.app/vehicle) |
+| Public Demo Session Key | `JunctionGuard2026` |
+| Installation | Not required |
 
-Junction Guard aims to warn road users before a possible collision.
+### How to Access
 
-## 2. Our Solution
-- Detect vehicles using ten roadside IR sensors.
-- Track participating vehicles using their phones’ GPS.
-- Estimate their speed, direction and arrival time.
-- Use **VERA-X** to predict whether vehicles may cross paths.
-- Show separate warnings on three roadside displays and send collision-risk notifications to both connected vehicles.
-- Use **FAIL GUARD** to show caution when certain sensor faults are detected.
+1. Open the dashboard.
+2. Enter `JunctionGuard2026` as the session key.
+3. Click **Connect**.
+4. Select a traffic scenario.
+5. Click **Play** to observe vehicle movement and predicted conflicts.
 
-## 3. How It Works
+### Test Vehicle Notifications
+
+1. Open the vehicle interface on two smartphones.
+2. Enter the same demo session key.
+3. Assign vehicle IDs `JG-001` and `JG-002`.
+4. Click **Connect vehicle** on both devices.
+5. Select the Car & Tractor Conflict scenario on the dashboard.
+6. Reset and play the simulation.
+7. Observe warning alerts on both connected devices.
+
+Keep the phone pages open to receive alerts.
+
+The public deployment supports simulation only. Live GPS and
+physical hardware integration are restricted to controlled local testing.
+
+## 2. Problem Statement
+
+Rural roads and highways often intersect at unsignalised junctions
+where cars, motorcycles, trucks, buses and agricultural vehicles
+travel at different speeds.
+
+Limited visibility, overspeeding and a lack of real-time warnings
+can leave drivers with insufficient time to react to potential
+collisions.
+
+Conventional static road signs cannot predict the movement of
+approaching vehicles or provide situation-specific warnings.
+
+## 3. Our Solution
+
+Junction Guard is a hardware and software-based predictive
+road safety prototype designed to identify potential junction
+conflicts and warn affected road users before impact.
+
+### Key Features
+
+- Multi-vehicle traffic simulation and tracking.
+- GPS-based tracking of connected, consenting vehicles.
+- Real-time conflict prediction.
+- Adaptive crossing-duration estimation.
+- Road-condition-based speed modelling.
+- Direction-specific roadside warning displays.
+- Collision alerts on connected smartphones.
+- Fault detection and caution warnings.
+- Interactive dashboard and experimental data export.
+
+## 4. System Architecture
 
 ```mermaid
 flowchart TD
-    A[Vehicles approach junction] --> B[IR sensors detect movement]
-    B --> C[ESP32 measures speed and direction]
-    C --> D[Prediction system checks for possible conflicts]
-    G[Phone GPS: position, speed and direction] --> D
-    D --> E[Roadside warning displays]
-    D --> F[Laptop dashboard]
-    D --> H[Vehicle A notification]
-    D --> I[Vehicle B notification]
+    A[Approaching Vehicles] --> B[IR Roadside Sensors]
+    A --> C[Connected GPS Devices]
+    B --> D[ESP32 Controller]
+    D --> E[FastAPI Backend]
+    C --> E
+    E --> F[VERA-X Prediction Engine]
+    F --> G[Roadside Warning Displays]
+    F --> H[Vehicle Phone Alerts]
+    F --> I[Monitoring Dashboard]
+    D --> J[FAIL GUARD]
+    J --> G
 ```
 
-Six sensors measure movement on three roads. Four more observe the junction boundary. The laptop shows detected vehicles, predicted risks and warnings.
+### Core Innovations
 
-### GPS Tracking & Vehicle Notifications
+**VERA-X:** Estimates vehicle arrival and junction occupancy
+times to predict potential conflicts before vehicles intersect.
 
-- Drivers connect to the vehicle interface and allow GPS tracking.
-- Phone location, speed and direction (when available) help the software estimate when each vehicle may reach the junction.
-- When a possible conflict is predicted, both connected vehicle pages receive warnings. The dashboard records their acknowledgements.
-- This complements roadside sensor detection; a vehicle without a connected phone cannot receive a personal notification.
+**FAIL GUARD:** Detects certain sensor and communication faults
+and generates caution warnings when system information is unreliable.
 
-Alerts use the network, not the GPS signal itself. The phone page must remain connected and active; sound and vibration depend on browser support. Background push notifications are not implemented. GPS and roadside tracks are not yet automatically matched to the same vehicle.
+**Dual Warning Mechanism:** Sends warnings through roadside LED
+displays and connected vehicle phone interfaces.
 
-**Technologies:** Python, FastAPI, HTML, CSS, JavaScript, browser Geolocation API, ESP32, pySerial and Railway.
+## 5. Hardware Components
 
-## 4. How to Run
+| Component | Quantity | Purpose |
+|---|---:|---|
+| ESP32 WROOM-32 | 1 | Processing and communication |
+| IR Sensors | 10 | Vehicle movement detection |
+| MAX7219 LED Matrix | 3 | Direction-specific warnings |
+| PCF8575 | 1 | Sensor input expansion |
+| 74HCT245N | 1 | Display logic-level conversion |
+| HC-SR04 Ultrasonic Sensor | 3 | Planned occupancy verification |
+| Power Supply and Wiring | As required | Electrical connections |
 
-Open the project folder in VS Code and run:
+Six IR sensors estimate vehicle movement across three approaches.
+Four additional sensors provide junction-boundary observations.
+
+Hardware documentation: [Hardware Guide](hardware/README.md)
+
+## 6. Technologies Used
+
+- Python and FastAPI
+- HTML, CSS and JavaScript
+- Browser Geolocation API
+- ESP32 and Arduino IDE
+- PySerial
+- REST APIs
+- Railway Cloud Deployment
+- Git and GitHub
+
+## 7. Run Locally
+
+Clone the repository:
+
+```powershell
+git clone https://github.com/riddhi-ai/JunctionGuard-RoadSafety.git
+cd JunctionGuard-RoadSafety
+```
+
+Install dependencies and start the application:
 
 ```powershell
 python -m venv .venv
@@ -63,61 +147,97 @@ python -m venv .venv
 .\.venv\Scripts\python.exe run.py
 ```
 
-1. Open [http://localhost:8000](http://localhost:8000).
-2. Enter the session key from the terminal.
-3. Select the car-and-tractor simulation.
-4. Observe vehicle movement and warning messages.
+Open http://localhost:8000 and enter the private local session
+key displayed in the terminal.
 
-**Phone demo:** Connect two phones to the same trusted Wi-Fi. Open `http://LAPTOP_IP:8000/vehicle`, enter the same session key and use IDs JG-001 and JG-002. Keep the pages open and reset the scenario to observe alerts on both phones. This mode uses simulated locations.
+### Connect Hardware
 
-**Live GPS lab test:** Use a trusted HTTPS connection, set the controlled test junction’s coordinates, switch to GPS + roadside sensors, and start GPS on participating phones with consent. See [architecture notes](documentation/architecture.md).
-
-## 5. Hardware Used
-
-| Component | Quantity | Purpose |
-|---|---:|---|
-| ESP32 WROOM-32 | 1 | Processes sensor data |
-| IR sensors | 10 | Detect vehicle movement |
-| MAX7219 LED matrix | 3 | Shows roadside warnings |
-| PCF8575 | 1 | Connects additional sensors |
-| 74HCT245N | 1 | Converts display logic levels |
-| Power supplies and wires | As needed | Power and connections |
-| HC-SR04 ultrasonic | 3 | Planned occupancy detection |
-
-**Cost:** To be updated using actual purchase records.
-
-After checking the wiring and uploading the firmware, connect the ESP32 via USB:
+After verifying wiring and uploading the firmware, connect
+the ESP32 through USB.
 
 ```powershell
 $key = Read-Host "Local session key"
 .\.venv\Scripts\python.exe hardware/serial_bridge.py --port COM5 --key $key
 ```
 
-Replace COM5 with the actual port. See [hardware guide](hardware/README.md).
+Replace `COM5` with the actual ESP32 port.
 
-## 6. Testing & Expected Impact
+Live GPS requires user consent, trusted HTTPS and a configured
+test junction.
 
-**22 out of 22 software tests passed.** [View test results](experiments/automated_test_results.txt).
+## 8. Project Structure
+
+```text
+JunctionGuard/
+├── software/        Backend and prediction algorithms
+├── web/             Dashboard and mobile interface
+├── hardware/        ESP32 firmware and serial bridge
+├── tests/           Automated software tests
+├── experiments/     Test results and trial data
+├── documentation/   Technical documentation
+├── Dockerfile       Deployment configuration
+├── requirements.txt
+├── run.py
+└── README.md
+```
+
+## 9. Testing and Current Progress
+
+**22 out of 22 automated software tests passed.**
+
+[Test Results](experiments/automated_test_results.txt)
+
+Run the tests:
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-The software tests cover simulated traffic, GPS input checks, predicted conflicts, client acknowledgement and hardware commands. Physical sensor tests and real-device notification performance are still pending.
+| Feature | Status |
+|---|---|
+| Collision prediction engine | Implemented |
+| Interactive dashboard | Implemented |
+| Multi-vehicle simulation | Implemented |
+| GPS tracking interface | Implemented |
+| Connected phone alerts | Implemented |
+| Railway deployment | Configured |
+| Hardware integration interface | Implemented |
+| Physical hardware validation | Pending |
+| Ultrasonic integration | Planned |
 
-We aim to improve early hazard awareness. Future trials will measure detection errors, warning lead time, notification acknowledgement time and hardware response time. Accident reduction is not yet proven.
+## 10. Expected Road Safety Impact
 
-## 7. Project Links
-- Railway demo: Add URL (simulation only)
-- Demo video: Add URL
-- Pitch deck: Add URL
+- Earlier awareness of potential junction conflicts.
+- Improved driver reaction opportunities.
+- Situation-specific roadside warnings.
+- Affordable monitoring of rural junctions.
+- Support for future scalable road safety deployments.
 
-Keep session keys private. Live GPS requires consent and trusted HTTPS.
+Future experiments will measure warning lead time, speed estimation
+accuracy, false warnings, missed warnings and notification latency.
 
-## 8. Our Team
-- **Riddhi Naskari:** Software, dashboard, GPS interface, testing and deployment.
-- **Vishwanand Idhole:** Hardware, IoT, sensors and ESP32 integration.
+Actual accident reduction has not yet been established.
 
-**Next steps:** Test hardware, measure performance and integrate ultrasonic sensors. The current model cannot detect every vehicle or every type of collision. No warning does not mean it is safe to cross.
+## 11. Future Roadmap
 
-*Research prototype for controlled demonstrations only. Not for public-road use.*
+- Complete physical hardware testing and calibration.
+- Integrate ultrasonic occupancy sensors.
+- Improve GPS and roadside sensor association.
+- Evaluate warning accuracy and communication latency.
+- Explore solar-powered roadside installations.
+- Conduct supervised pilot studies.
+
+## 12. Our Team
+
+| Team Member | Responsibilities |
+|---|---|
+| **Riddhi Naskari** | Software Development, Backend, GPS Interface, Dashboard, Testing and Deployment |
+| **Vishwanand Idhole** | Hardware Development, IoT, Robotics, ESP32 and Sensor Integration |
+
+---
+
+**Junction Guard — Predict Early. Warn Both.**
+
+*Research prototype for controlled demonstrations only.
+Not a certified collision-prevention system.
+Absence of a warning does not indicate that it is safe to cross.*public-road use.*
