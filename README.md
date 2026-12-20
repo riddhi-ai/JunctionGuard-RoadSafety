@@ -8,7 +8,7 @@ PS 01 : Safer Speeds on Rural Roads and Highways
 
 ## 1. The Problem
 1. The Problem
-At unsignalised rural–highway junctions, vehicles approaching from different directions may enter the intersection simultaneously, creating a risk of collision. High speeds, limited visibility, varying vehicle speeds and unpredictable crossing behaviour increase this risk.
+At unsignalized rural highway junctions, vehicles approaching from different directions may enter the intersection simultaneously, creating a risk of collision. High speeds, limited visibility, varying vehicle speeds and unpredictable crossing behaviour increase this risk.
 
 Conventional static warning signs cannot detect approaching vehicles, predict potential conflicts or provide timely warnings to individual road users.
 
