@@ -1,0 +1,1 @@
+trial_id,source,scenario,vehicle_a,vehicle_b,independent_ground_truth,predicted_risk,warning_lead_time_s,client_a_ack_ms,client_b_ack_ms,hardware_warning_observed,notes
