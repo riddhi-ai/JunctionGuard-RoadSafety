@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  PS 01 : Safer Speeds on Rural Roads and Highways
+  **PS 01 : Safer Speeds on Rural Roads and Highways**
 </p>
 
 <p align="center">
