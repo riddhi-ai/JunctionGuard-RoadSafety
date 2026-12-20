@@ -126,7 +126,6 @@ and generates caution warnings when system information is unreliable.
 **Dual Warning Mechanism:** Sends warnings through roadside LED
 displays and connected vehicle phone interfaces.
 
-## 5. Hardware Components
 ## 5. Hardware Architecture
 
 Junction Guard integrates roadside sensors, embedded processing
