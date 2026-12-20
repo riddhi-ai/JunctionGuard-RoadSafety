@@ -1,4 +1,4 @@
-<!-- <p align="center">
+<p align="center">
   <img src="web/icon.png" width="100" alt="Junction Guard Logo">
 </p>
 
@@ -7,12 +7,14 @@
 
 **RURAL CONNECT 4.0 | Road Safety Hackathon 2027**
 
-**PS 01 : Safer Speeds on Rural Roads and Highways** -->
+**PS 01 : Safer Speeds on Rural Roads and Highways**
 
 <p align="center">
-  <img src="assets/paniit.png" width="260" alt="PanIIT Odisha Summit 2027">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/coers.png" width="110" alt="CoERS IIT Madras">
+  <img src="https://odisha.paniit.org/_astro/wordmark-on-sand.BUeC1ygY.png" width="220" alt="PanIIT Odisha Summit">
+  &nbsp;&nbsp;&nbsp;
+  <img src="web/icon.png" width="100" alt="Junction Guard">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://coers.iitm.ac.in/wp-content/uploads/2025/10/CoERS_logo_new_1-01-2.png" width="110" alt="CoERS IIT Madras">
 </p>
 ## 1. Live Demo
 
