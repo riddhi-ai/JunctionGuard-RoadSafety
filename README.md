@@ -1,4 +1,4 @@
-<p align="center">
+<!-- <p align="center">
   <img src="web/icon.png" width="100" alt="Junction Guard Logo">
 </p>
 
@@ -7,8 +7,49 @@
 
 **RURAL CONNECT 4.0 | Road Safety Hackathon 2027**
 
-**PS 01 : Safer Speeds on Rural Roads and Highways**
+**PS 01 : Safer Speeds on Rural Roads and Highways** -->
+<p align="center">
+  <img src="assets/paniit.png" width="260" alt="PanIIT Odisha Summit 2027">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/coers.png" width="110" alt="CoERS IIT Madras">
+</p>
 
+<p align="center">
+  <b>PanIIT Odisha Summit 2027 | Government of Odisha</b>
+</p>
+
+<p align="center">
+  <b>SAMRUDDHA ODISHA 2036 • VIKSIT BHARAT 2047</b>
+</p>
+
+<hr>
+
+<p align="center">
+  <img src="web/icon.png" width="110" alt="Junction Guard Logo">
+</p>
+
+<h1 align="center">Junction Guard 4.1</h1>
+
+<h3 align="center">Predict Early. Warn Both.</h3>
+
+<p align="center">
+  <b>RURAL CONNECT 4.0 | Road Safety Hackathon 2027</b>
+</p>
+
+<p align="center">
+  PS 01 — Safer Speeds on Rural Roads and Highways
+</p>
+
+<p align="center">
+  <a href="https://junctionguard41-production.up.railway.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Online-success">
+  </a>
+  <img src="https://img.shields.io/badge/Software_Tests-22%2F22-success">
+  <img src="https://img.shields.io/badge/Version-4.1-blue">
+  <img src="https://img.shields.io/badge/Type-Research_Prototype-orange">
+</p>
+
+<hr>
 ## 1. Live Demo
 
 | Access | Details |
