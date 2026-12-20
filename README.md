@@ -127,7 +127,57 @@ and generates caution warnings when system information is unreliable.
 displays and connected vehicle phone interfaces.
 
 ## 5. Hardware Components
+## 5. Hardware Architecture
 
+Junction Guard integrates roadside sensors, embedded processing
+and electronic warning displays to support predictive road safety.
+
+### Hardware Components
+
+| Component | Quantity | Purpose |
+|---|---:|---|
+| ESP32 WROOM-32 | 1 | Central processing and communication |
+| IR Obstacle Sensors | 10 | Vehicle detection, speed and direction estimation |
+| MAX7219 LED Matrix | 3 | Direction-specific warning indicators |
+| PCF8575 | 1 | GPIO expansion |
+| 74HCT245N | 1 | Display logic-level conversion |
+| HC-SR04 Ultrasonic Sensors | 3 | Planned occupancy verification |
+| Power Supply and Wiring | As required | Electrical connections |
+
+Six IR sensors estimate vehicle movement across three approaches.
+Four additional sensors provide junction-boundary observations.
+
+### Prototype Specifications
+
+| Parameter | Specification |
+|---|---|
+| Platform dimensions | 120 × 90 cm |
+| Highway width | 24 cm |
+| Rural road width | 16 cm |
+| Intersection | Intelligent T-junction |
+| Risk assessment architecture | VERA-X |
+| Fault-monitoring architecture | FAIL GUARD |
+| Warning system | Three independent electronic displays |
+
+### Key Hardware Features
+
+- Multi-directional vehicle monitoring.
+- Dynamic roadside warning displays.
+- Multi-sensor integration.
+- GPS-enabled hardware–software coordination.
+- Low-cost and energy-efficient design objective.
+- Modular and scalable architecture.
+- Camera-independent roadside vehicle detection.
+
+### Hardware Documentation
+
+- [Hardware Guide](hardware/README.md)
+- [ESP32 Firmware](hardware/junction_guard/)
+- [Serial Bridge](hardware/serial_bridge.py)
+
+**Current Stage:** Physical hardware integration and validation
+are in progress.
+<!-- 
 | Component | Quantity | Purpose |
 |---|---:|---|
 | ESP32 WROOM-32 | 1 | Processing and communication |
@@ -139,7 +189,7 @@ displays and connected vehicle phone interfaces.
 | Power Supply and Wiring | As required | Electrical connections |
 
 Six IR sensors estimate vehicle movement across three approaches.
-Four additional sensors provide junction-boundary observations.
+Four additional sensors provide junction-boundary observations. -->
 
 Hardware documentation: [Hardware Guide](hardware/README.md)
 
