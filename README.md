@@ -13,6 +13,22 @@
   &nbsp;&nbsp;&nbsp;
   <img src="https://coers.iitm.ac.in/wp-content/uploads/2025/10/CoERS_logo_new_1-01-2.png" width="110" alt="CoERS IIT Madras">
 </p>
+<p align="center">
+  <img src="https://coers.iitm.ac.in/wp-content/uploads/2025/10/CoERS_logo_new_1-01-2.png" height="85" alt="CoERS IIT Madras">
+  &nbsp;&nbsp; | &nbsp;&nbsp;
+  <img src="https://odisha.paniit.org/_astro/wordmark-on-sand.BUeC1ygY.png" height="85" alt="PanIIT Odisha Summit">
+  &nbsp;&nbsp; | &nbsp;&nbsp;
+  <b>Government of Odisha</b>
+</p>
+
+<p align="center">
+  <b>CoERS, IIT Madras | PanIIT Alumni India | Government of Odisha</b>
+</p>
+
+<p align="center">
+  <img src="web/icon.png" width="100" alt="Junction Guard">
+</p>
+
 ## 1. Live Demo
 
 | Access | Details |
