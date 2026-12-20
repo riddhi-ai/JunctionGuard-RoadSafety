@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="web/icon.png" width="100" alt="Junction Guard Logo">
-</p>
-
 # Junction Guard 
 ### Predict Early. Warn Both.
 
