@@ -2,7 +2,7 @@
   <img src="web/icon.png" width="100" alt="Junction Guard">
 </p>
 
-<h1 align="center">Junction Guard 4.1</h1>
+<h1 align="center">Junction Guard </h1>
 
 <h3 align="center">Predict Early. Warn Both.</h3>
 
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  PS 01 — Safer Speeds on Rural Roads and Highways
+  PS 01 : Safer Speeds on Rural Roads and Highways
 </p>
 
 <p align="center">
