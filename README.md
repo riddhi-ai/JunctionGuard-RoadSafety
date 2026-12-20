@@ -1,15 +1,13 @@
-<p align="center"><img src="web/icon.png" width="90" alt="Junction Guard icon"></p>
-
 <p align="center">
   <img src="web/icon.png" width="100" alt="Junction Guard Logo">
 </p>
 
-# Junction Guard 4.1
+# Junction Guard 
 ### Predict Early. Warn Both.
 
 **RURAL CONNECT 4.0 | Road Safety Hackathon 2027**
 
-**PS 01 — Safer Speeds on Rural Roads and Highways**
+**PS 01 : Safer Speeds on Rural Roads and Highways**
 
 ## 1. Live Demo
 
@@ -44,6 +42,11 @@ The public deployment supports simulation only. Live GPS and
 physical hardware integration are restricted to controlled local testing.
 
 ## 2. Problem Statement
+At unsignalised rural–highway junctions, vehicles approaching from different directions may enter the intersection simultaneously, creating a risk of collision. High speeds, limited visibility, varying vehicle speeds and unpredictable crossing behaviour increase this risk.
+
+Conventional static warning signs cannot detect approaching vehicles, predict potential conflicts or provide timely warnings to individual road users.
+
+Junction Guard aims to address this gap through predictive collision-risk assessment, roadside sensors, GPS-based vehicle tracking and early warning notifications.
 
 Rural roads and highways often intersect at unsignalised junctions
 where cars, motorcycles, trucks, buses and agricultural vehicles
