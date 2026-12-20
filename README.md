@@ -1,7 +1,8 @@
 # Junction Guard 
 ### Predict Early. Warn Both.
 
-**RURAL CONNECT 4.0 | Road Safety Hackathon 2027**
+**RURAL CONNECT | Road Safety Hackathon 2027| CoERS, IIT Madras | PanIIT Alumni India | Government of Odisha
+<img width="694" height="48" alt="image" src="https://github.com/user-attachments/assets/386bbbb3-d01e-48a1-8dfe-c17ff4ebccc9" />**
 
 **PS 01 : Safer Speeds on Rural Roads and Highways**
 
