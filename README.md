@@ -1,24 +1,23 @@
-# Junction Guard 
-### Predict Early. Warn Both.
-
-**RURAL CONNECT | Road Safety Hackathon 2027| CoERS, IIT Madras | PanIIT Alumni India | Government of Odisha
-<img width="694" height="48" alt="image" src="https://github.com/user-attachments/assets/386bbbb3-d01e-48a1-8dfe-c17ff4ebccc9" />**
-
-**PS 01 : Safer Speeds on Rural Roads and Highways**
-
 <p align="center">
-  <img src="https://odisha.paniit.org/_astro/wordmark-on-sand.BUeC1ygY.png" width="220" alt="PanIIT Odisha Summit">
-  &nbsp;&nbsp;&nbsp;
   <img src="web/icon.png" width="100" alt="Junction Guard">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://coers.iitm.ac.in/wp-content/uploads/2025/10/CoERS_logo_new_1-01-2.png" width="110" alt="CoERS IIT Madras">
 </p>
+
+<h1 align="center">Junction Guard 4.1</h1>
+
+<h3 align="center">Predict Early. Warn Both.</h3>
+
 <p align="center">
-  <img src="https://coers.iitm.ac.in/wp-content/uploads/2025/10/CoERS_logo_new_1-01-2.png" height="85" alt="CoERS IIT Madras">
-  &nbsp;&nbsp; | &nbsp;&nbsp;
-  <img src="https://odisha.paniit.org/_astro/wordmark-on-sand.BUeC1ygY.png" height="85" alt="PanIIT Odisha Summit">
-  &nbsp;&nbsp; | &nbsp;&nbsp;
-  <b>Government of Odisha</b>
+  <b>RURAL CONNECT | Road Safety Hackathon 2027</b>
+</p>
+
+<p align="center">
+  PS 01 — Safer Speeds on Rural Roads and Highways
+</p>
+
+<p align="center">
+  <img src="https://coers.iitm.ac.in/wp-content/uploads/2025/10/CoERS_logo_new_1-01-2.png" height="90" alt="CoERS IIT Madras">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://odisha.paniit.org/_astro/wordmark-on-sand.BUeC1ygY.png" height="90" alt="PanIIT Odisha Summit">
 </p>
 
 <p align="center">
@@ -26,8 +25,10 @@
 </p>
 
 <p align="center">
-  <img src="web/icon.png" width="100" alt="Junction Guard">
+  <b>Samruddha Odisha 2036 • Viksit Bharat 2047</b>
 </p>
+
+<hr>
 
 ## 1. Live Demo
 
